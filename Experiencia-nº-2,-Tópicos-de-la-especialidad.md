@@ -3,3 +3,9 @@ Se presentará la experiencia nº 2 del laboratorio de Tópicos de la especialid
 
 ## Material utilizado
 a
+
+
+## Montaje
+### Parpadeo
+
+### Parpadeo con Potenciómetro
