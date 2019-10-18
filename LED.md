@@ -8,3 +8,5 @@ Dentro de las ventajas de los diodo LED, se pueden apreciar:
 * Son pequeña
 * Físicamente robusto
 * Pueden ser Duradero , depende al proyecto
+
+Fuente: `https://ciberstronic.com/que-es-un-diodo-led/`
