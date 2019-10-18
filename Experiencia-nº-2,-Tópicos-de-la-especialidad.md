@@ -7,10 +7,8 @@ Se presentará la experiencia nº 2 del laboratorio de Tópicos de la especialid
 * SBC
 
 
-
-
-
 ## Montaje
+
 ### Parpadeo
 
 ### Parpadeo con Potenciómetro
