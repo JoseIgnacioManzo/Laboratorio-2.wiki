@@ -2,7 +2,9 @@
 Se presentará la experiencia nº 2 del laboratorio de Tópicos de la especialidad, en el cuál se realizó una introducción al uso de Arduino y su programación, pasando por códigos básicos para poder entender su funcionamiento. De manera práctica, se trabaja con dos códigos, los cuales realizan una secuencia definida por el usuario, en donde se prende y apaga una luz LED en el primer caso y para el segundo código, se vuelve a utilizar el mismo LED pero mediante un potenciómetro.
 
 ## Material utilizado
-a
+Diodo LED
+
+
 
 
 ## Montaje
