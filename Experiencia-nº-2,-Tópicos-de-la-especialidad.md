@@ -4,7 +4,7 @@ Se presentará la experiencia nº 2 del laboratorio de Tópicos de la especialid
 ## Material utilizado
 *  [Diodo LED](https://github.com/JoseIgnacioManzo/Laboratorio-2.wiki.git)
 *  [Potenciómetro](https://github.com/JoseIgnacioManzo/Laboratorio-2.wiki.git)
-* SBC 
+* [SBC](https://github.com/JoseIgnacioManzo/Laboratorio-2.wiki.git)
 
 
 ## Montaje
