@@ -15,6 +15,8 @@ Se presenta el siguiente circuito, realizado durante la experiencia.
 Para este montaje, se utilizó el PIN 13, el cual se alimenta desde la línea negativa de la protoboard, luego, una resistencia hacia la linea de corriente, para que a través de la misma, conectar un LED hacia la línea negativa. Además, se conecta el lado positivo del LED a la línea positiva de la protoboard y tras esto, se conecta hacia Arduino.
 
 
-### Parpadeo
+## Códigos utilizados
+[Código Parpadeo](https://github.com/JoseIgnacioManzo/Laboratorio-2/blob/master/Blink)
 
-### Parpadeo con Potenciómetro
+[Código Parpadeo con Potenciómetro](https://github.com/JoseIgnacioManzo/Laboratorio-2/blob/master/blink2)
+### 
