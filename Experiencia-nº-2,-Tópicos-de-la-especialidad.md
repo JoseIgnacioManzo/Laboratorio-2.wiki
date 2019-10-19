@@ -8,8 +8,11 @@ Se presentará la experiencia nº 2 del laboratorio de Tópicos de la especialid
 
 
 ## Montaje
+Se presenta el siguiente circuito, realizado durante la experiencia.
+
 <a href="https://ibb.co/RT4qyj0"><img src="https://i.ibb.co/23YTNZt/20191004-200703.jpg" alt="20191004-200703" border="0"></a>
 
+Para este montaje, se utilizó el PIN 13, el cual se alimenta desde la línea negativa de la protoboard, luego, una resistencia hacia la linea de corriente, para que a través de la misma, conectar un LED hacia la línea negativa. Además, se conecta el lado positivo del LED a la línea positiva de la protoboard y tras esto, se conecta hacia Arduino.
 
 
 ### Parpadeo
