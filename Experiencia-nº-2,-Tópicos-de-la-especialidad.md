@@ -8,6 +8,9 @@ Se presentará la experiencia nº 2 del laboratorio de Tópicos de la especialid
 
 
 ## Montaje
+![Circuito Montado]([img]https://i.ibb.co/23YTNZt/20191004-200703.jpg[/img][/url])
+
+
 
 ### Parpadeo
 
