@@ -8,7 +8,7 @@ Se presentará la experiencia nº 2 del laboratorio de Tópicos de la especialid
 
 
 ## Montaje
-![Circuito Montado]([img]https://i.ibb.co/23YTNZt/20191004-200703.jpg[/img][/url])
+<a href="https://ibb.co/RT4qyj0"><img src="https://i.ibb.co/23YTNZt/20191004-200703.jpg" alt="20191004-200703" border="0"></a>
 
 
 
